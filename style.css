@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    text-align: center;
+  }
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    min-height: 80vh;
+  }
+  
+  .box {
+    width: 200px;
+    height: 150px;
+    background-color: #3e8ef7;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease;
+  }
+  
+  .box:hover {
+    transform: scale(1.05);
+    background-color: #2a6cd6;
+  }
+  
+/* Challenge: Alternate Box Colors */
+.box:nth-child(even) { background-color: #28a745; }
+.box:nth-child(odd)  { background-color: #17a2b8; }
+
+
+
+
+  /* ============================
+   REFLECTION QUESTIONS
+   ============================
+
+1. What difficulties did you encounter when items started wrapping?
+   - At first, the boxes didn’t center properly when wrapping. 
+     Adjusting justify-content and align-items to “center” fixed it.
+
+2. How did you resolve them?
+   - I added flex-wrap: wrap; and gap: 20px; to control spacing and wrapping.
+
+3. What did you learn about how Flexbox manages alignment and wrapping?
+   - Flexbox automatically adjusts item placement, spacing, and wrapping 
+     without needing floats or manual positioning. It’s responsive by design.*/
+
